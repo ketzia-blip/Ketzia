@@ -1,0 +1,14 @@
+# Batasi bot AI
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: CCBot
+User-agent: Google-Extended
+User-agent: PerplexityBot
+User-agent: Bytespider
+Disallow: /
+
+# Mesin pencari lain diizinkan
+User-agent: *
+Allow: /
+
+Sitemap: https://GANTI-NAMA.netlify.app/sitemap.xml

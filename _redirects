@@ -1,0 +1,6 @@
+# URL mapping: alamat dinamis/lama ke URL bersih
+/index.php page=home      /              301!
+/index.php page=about     /tentang/      301!
+/index.php page=portfolio /portofolio/   301!
+/about-me                 /tentang/      301
+/index.php                /              301

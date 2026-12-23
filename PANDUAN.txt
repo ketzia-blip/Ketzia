@@ -1,0 +1,19 @@
+CARA A (disarankan, sitemap otomatis)
+1. Unggah semua isi folder ini ke repositori GitHub baru.
+2. Netlify: Add new project > Import an existing project > pilih repositori > Deploy.
+   Alamat situs otomatis masuk ke sitemap.xml dan robots.txt.
+
+CARA B (cepat, drag and drop)
+1. Ganti GANTI-NAMA.netlify.app di public/sitemap.xml dan public/robots.txt dengan alamat situsmu.
+2. Seret folder "public" ke https://app.netlify.com/drop lalu masuk/daftar agar situs tersimpan.
+   (Unggah ulang folder public setelah mengganti alamat.)
+
+GOOGLE SEARCH CONSOLE
+1. Tambah properti "Awalan URL" berisi alamat situs.
+2. Pilih verifikasi "Tag HTML", tempel tag di public/index.html pada komentar yang tersedia, deploy ulang, klik Verifikasi.
+3. Menu Peta Situs: kirim sitemap.xml.
+4. Inspeksi URL: minta pengindeksan. Ambil tangkapan layar sebagai bukti.
+
+UJI
+- /robots.txt dan /sitemap.xml terbuka di browser.
+- /index.php?page=about berpindah ke /tentang/.
